@@ -91,8 +91,9 @@ QBZ uses a background Firefox instance for authentication and stream decryption;
 Chilpa plays the audio through its own engine. Its README credits
 [Matthew (@matthewprince)](https://github.com/matthewprince) and
 [ZBQ](https://github.com/matthewprince/zbq) for the browser bridge approach.
-Linux playback and gapless were validated, and 0.1.5 was checked with Firefox
-installed as a Snap. macOS sign-in and playback were validated with 0.1.4.
+Linux playback and gapless were validated; 0.1.5 was checked with Firefox
+installed as a Snap, and 0.1.6 on a processor without AVX2. macOS sign-in and
+playback were validated with 0.1.4.
 
 ## Catalog format
 
