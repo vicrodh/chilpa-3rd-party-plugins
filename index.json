@@ -241,40 +241,64 @@
     {
       "id": "io.github.vicrodh.qbz",
       "name": "QBZ (Qobuz client)",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "description": "(Additional packages required) Qobuz browsing, search, library and playback. Requires Chilpa 0.1.3, Firefox and FFmpeg. A background Firefox instance handles authentication and stream decryption; Chilpa plays the audio. Linux x86_64 and arm64 (glibc 2.36+), macOS Apple Silicon and Intel (macOS 14+) and Windows x86_64 (Chilpa 0.1.4+).",
       "author": "vicrodh",
       "category": "Streaming",
       "repository": "https://github.com/vicrodh/chilpa-pg-qbz",
-      "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.6/pg-qbz-0.1.6-linux-x86_64.zip",
-      "sha256": "778150747cfeae7f6f2e78abed22671a1fe1b2cd60c7f6478b48c0aadc6b85fb",
+      "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.7/pg-qbz-0.1.7-linux-x86_64.zip",
+      "sha256": "055b06866492c586aae01ff4639f20975062a38021edf151a603e3994c161126",
       "api": {
         "min": 1,
         "max": 1
       },
       "classification": "third_party",
       "packages": {
+        "linux-aarch64": {
+          "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.7/pg-qbz-0.1.7-linux-aarch64.zip",
+          "sha256": "b711280c68aaea37d3a8814ed0b1ae42907f5181d2d378e217024c2d722bb4df"
+        },
         "linux-x86_64": {
-          "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.6/pg-qbz-0.1.6-linux-x86_64.zip",
-          "sha256": "778150747cfeae7f6f2e78abed22671a1fe1b2cd60c7f6478b48c0aadc6b85fb"
+          "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.7/pg-qbz-0.1.7-linux-x86_64.zip",
+          "sha256": "055b06866492c586aae01ff4639f20975062a38021edf151a603e3994c161126"
         },
         "macos-aarch64": {
-          "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.6/pg-qbz-0.1.6-macos-aarch64.zip",
-          "sha256": "5b81bc52934890f9ef29d4a76b973a226cbc69c6db08ac00f37ddc7f8b2fc073"
+          "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.7/pg-qbz-0.1.7-macos-aarch64.zip",
+          "sha256": "8029c3d07be377421755ccee3d40afd74a7caa575b3fd70b3a5b85b20cf2a7bf"
+        },
+        "macos-x86_64": {
+          "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.7/pg-qbz-0.1.7-macos-x86_64.zip",
+          "sha256": "67f3a707c4ace94d8ace46db329b2d697d2e4374a1b51d4cc000239899114489"
+        },
+        "windows-x86_64": {
+          "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.7/pg-qbz-0.1.7-windows-x86_64.zip",
+          "sha256": "93f1726114db03a3cd0a1382c232dd8da4de7bb6b53363966351bcec1ad1b594"
         }
       },
       "validation": {
         "project": "Chilpa",
-        "status": "passed",
-        "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/3f1cf58efab8fe19ed978c33122860cac960e059/validation/qbz-0.1.6-linux-x86_64.json",
+        "status": "partial",
+        "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/15718906b2d81a046fd83a349069fafad34b4bda/validation/qbz-0.1.7-linux-x86_64.json",
         "platforms": {
+          "linux-aarch64": {
+            "status": "partial",
+            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/15718906b2d81a046fd83a349069fafad34b4bda/validation/qbz-0.1.7-linux-aarch64.json"
+          },
           "linux-x86_64": {
             "status": "passed",
-            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/3f1cf58efab8fe19ed978c33122860cac960e059/validation/qbz-0.1.6-linux-x86_64.json"
+            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/15718906b2d81a046fd83a349069fafad34b4bda/validation/qbz-0.1.7-linux-x86_64.json"
           },
           "macos-aarch64": {
             "status": "passed",
-            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/3f1cf58efab8fe19ed978c33122860cac960e059/validation/qbz-0.1.6-macos-aarch64.json"
+            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/15718906b2d81a046fd83a349069fafad34b4bda/validation/qbz-0.1.7-macos-aarch64.json"
+          },
+          "macos-x86_64": {
+            "status": "partial",
+            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/15718906b2d81a046fd83a349069fafad34b4bda/validation/qbz-0.1.7-macos-x86_64.json"
+          },
+          "windows-x86_64": {
+            "status": "passed",
+            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/15718906b2d81a046fd83a349069fafad34b4bda/validation/qbz-0.1.7-windows-x86_64.json"
           }
         }
       }
