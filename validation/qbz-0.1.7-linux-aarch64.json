@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "plugin_id": "io.github.vicrodh.qbz",
+  "plugin_version": "0.1.7",
+  "author": "vicrodh",
+  "classification": "official",
+  "validation": {
+    "project": "Chilpa",
+    "status": "partial",
+    "date": "2026-12-06",
+    "scope": [
+      "CI tests and production packaging on the platform's own runner",
+      "the exact package loaded by the released Chilpa host in a disposable profile"
+    ],
+    "pending": [
+      "the maintainer's own smoke on this platform"
+    ],
+    "hosts": [
+      {
+        "version": "0.1.4",
+        "backend": "native",
+        "source_commit": "ca04c2b7a443a41814d2c322fa54e1bc85e4b072"
+      }
+    ]
+  },
+  "source": {
+    "repository": "https://github.com/vicrodh/chilpa-pg-qbz",
+    "commit": "69a9ce18237db2261c4e641b289805b4adc09b34",
+    "tag": "v0.1.7"
+  },
+  "package": {
+    "name": "pg-qbz-0.1.7-linux-aarch64.zip",
+    "url": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.7/pg-qbz-0.1.7-linux-aarch64.zip",
+    "sha256": "b711280c68aaea37d3a8814ed0b1ae42907f5181d2d378e217024c2d722bb4df",
+    "compressed_bytes": 20933756,
+    "expanded_bytes": 54109722,
+    "platform": "linux-aarch64",
+    "publication": "release"
+  },
+  "contract": {
+    "api_version": 1,
+    "runtime": "process"
+  },
+  "permissions": [
+    {
+      "type": "network",
+      "domains": [
+        "www.qobuz.com",
+        "qobuz-qobuz-prod.web.arc-cdn.net",
+        "play.qobuz.com",
+        "streaming-qobuz-std.akamaized.net",
+        "static.qobuz.com",
+        "d12eggcejhfkay.cloudfront.net",
+        "127.0.0.1"
+      ]
+    },
+    {
+      "type": "register_source"
+    },
+    {
+      "type": "register_panel"
+    },
+    {
+      "type": "own_account",
+      "keyring": false
+    },
+    {
+      "type": "desktop_companion",
+      "entry": "browser/qbz-browser"
+    }
+  ],
+  "ci": {
+    "status": "passed",
+    "run": "https://github.com/vicrodh/chilpa-pg-qbz/actions/runs/47612398971",
+    "build_commit": "69a9ce18237db2261c4e641b289805b4adc09b34"
+  },
+  "exact_package_host_integration": "passed",
+  "live_account_playback": "not tested",
+  "physical_audio": "not tested",
+  "maintainer_smoke": null,
+  "host_checks": [
+    {
+      "plugin": "io.github.vicrodh.qbz",
+      "version": "0.1.7",
+      "platform": "linux-aarch64",
+      "status": "passed",
+      "package": {
+        "file": "0.1.7-linux-aarch64.zip",
+        "sha256": "b711280c68aaea37d3a8814ed0b1ae42907f5181d2d378e217024c2d722bb4df"
+      },
+      "host": {
+        "version": "0.1.4",
+        "source_commit": "ca04c2b7a443a41814d2c322fa54e1bc85e4b072",
+        "platform": "linux-aarch64",
+        "binary_sha256": "06786c28a2e79f2d9b14121914f6541fd78daf04b66e798c513eb702889ab299",
+        "system": "Linux 7.0.0-1020-azure aarch64",
+        "display": "offscreen",
+        "profile": "disposable",
+        "exact_package_installed": true,
+        "approval": "pre-approved for what the manifest asks"
+      },
+      "checks": [
+        "host starts with the package installed",
+        "host starts the package's worker",
+        "worker stays running for 10 s",
+        "installed worker unchanged",
+        "no interface failure in the host log"
+      ],
+      "results": {
+        "worker_started": true,
+        "worker_held": true,
+        "worker_unchanged": true,
+        "log_failures": []
+      },
+      "physical_audio_used": false,
+      "live_account_used": false,
+      "real_profile_modified": false
+    }
+  ]
+}

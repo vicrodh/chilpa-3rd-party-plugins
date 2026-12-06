@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "plugin_id": "io.github.vicrodh.qbz",
+  "plugin_version": "0.1.7",
+  "author": "vicrodh",
+  "classification": "official",
+  "validation": {
+    "project": "Chilpa",
+    "status": "passed",
+    "date": "2026-12-06",
+    "scope": [
+      "CI tests and production packaging on the platform's own runner",
+      "the exact package loaded by the released Chilpa host in a disposable profile",
+      "the maintainer's own smoke on this platform"
+    ],
+    "pending": [],
+    "hosts": [
+      {
+        "version": "0.1.4",
+        "backend": "native",
+        "source_commit": "ca04c2b7a443a41814d2c322fa54e1bc85e4b072"
+      }
+    ]
+  },
+  "source": {
+    "repository": "https://github.com/vicrodh/chilpa-pg-qbz",
+    "commit": "69a9ce18237db2261c4e641b289805b4adc09b34",
+    "tag": "v0.1.7"
+  },
+  "package": {
+    "name": "pg-qbz-0.1.7-macos-aarch64.zip",
+    "url": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.7/pg-qbz-0.1.7-macos-aarch64.zip",
+    "sha256": "8029c3d07be377421755ccee3d40afd74a7caa575b3fd70b3a5b85b20cf2a7bf",
+    "compressed_bytes": 25236483,
+    "expanded_bytes": 61512834,
+    "platform": "macos-aarch64",
+    "publication": "release"
+  },
+  "contract": {
+    "api_version": 1,
+    "runtime": "process"
+  },
+  "permissions": [
+    {
+      "type": "network",
+      "domains": [
+        "www.qobuz.com",
+        "qobuz-qobuz-prod.web.arc-cdn.net",
+        "play.qobuz.com",
+        "streaming-qobuz-std.akamaized.net",
+        "static.qobuz.com",
+        "d12eggcejhfkay.cloudfront.net",
+        "127.0.0.1"
+      ]
+    },
+    {
+      "type": "register_source"
+    },
+    {
+      "type": "register_panel"
+    },
+    {
+      "type": "own_account",
+      "keyring": false
+    },
+    {
+      "type": "desktop_companion",
+      "entry": "browser/qbz-browser"
+    }
+  ],
+  "ci": {
+    "status": "passed",
+    "run": "https://github.com/vicrodh/chilpa-pg-qbz/actions/runs/47612398971",
+    "build_commit": "69a9ce18237db2261c4e641b289805b4adc09b34"
+  },
+  "exact_package_host_integration": "passed",
+  "live_account_playback": "maintainer smoke passed, not itemized",
+  "physical_audio": "maintainer smoke passed, not itemized",
+  "maintainer_smoke": {
+    "date": "2026-12-06",
+    "verdict": "passed",
+    "itemized": false,
+    "machine": "maintainer's Mac mini (Apple M2)",
+    "host": "not stated",
+    "package": "qbz-0.1.7-macos-aarch64.zip",
+    "package_sha256": "8029c3d07be377421755ccee3d40afd74a7caa575b3fd70b3a5b85b20cf2a7bf",
+    "built_from": "69a9ce1",
+    "ci_run": 47612398971,
+    "maintainer_words": "Verde, publica"
+  },
+  "host_checks": [
+    {
+      "plugin": "io.github.vicrodh.qbz",
+      "version": "0.1.7",
+      "platform": "macos-aarch64",
+      "status": "passed",
+      "package": {
+        "file": "0.1.7-macos-aarch64.zip",
+        "sha256": "8029c3d07be377421755ccee3d40afd74a7caa575b3fd70b3a5b85b20cf2a7bf"
+      },
+      "host": {
+        "version": "0.1.4",
+        "source_commit": "ca04c2b7a443a41814d2c322fa54e1bc85e4b072",
+        "platform": "macos-aarch64",
+        "binary_sha256": null,
+        "system": "Darwin 24.6.0 arm64",
+        "display": "offscreen",
+        "profile": "disposable",
+        "exact_package_installed": true,
+        "approval": "pre-approved for what the manifest asks"
+      },
+      "checks": [
+        "host starts with the package installed",
+        "host starts the package's worker",
+        "worker stays running for 10 s",
+        "installed worker unchanged",
+        "no interface failure in the host log"
+      ],
+      "results": {
+        "worker_started": true,
+        "worker_held": true,
+        "worker_unchanged": true,
+        "log_failures": []
+      },
+      "physical_audio_used": false,
+      "live_account_used": false,
+      "real_profile_modified": false
+    }
+  ]
+}

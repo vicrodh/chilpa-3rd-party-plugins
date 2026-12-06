@@ -38,7 +38,7 @@
       "id": "app.chilpa.tidal",
       "name": "Tidal",
       "version": "0.2.7",
-      "description": "Third-party Tidal library, discovery, genre shelves, mixes, playlists and playback. Requires Chilpa 0.1.3 and a Tidal subscription. Linux x86_64 and macOS Apple Silicon.",
+      "description": "Third-party Tidal library, discovery, genre shelves, mixes, playlists and playback. Requires Chilpa 0.1.3 and a Tidal subscription. Linux, macOS and Windows (Windows from Chilpa 0.1.4).",
       "author": "vicrodh",
       "category": "Streaming",
       "repository": "https://github.com/vicrodh/chilpa-pg-tidal",
@@ -54,6 +54,10 @@
         "status": "partial",
         "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/944600c43fe486d1e56bbbb3384699f993862c9a/validation/tidal-0.2.7-linux-x86_64.json",
         "platforms": {
+          "linux-aarch64": {
+            "status": "partial",
+            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/cbbe25a7961b2f7ffc49bcd3c735592595a538ef/validation/tidal-0.2.7-linux-aarch64.json"
+          },
           "linux-x86_64": {
             "status": "partial",
             "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/944600c43fe486d1e56bbbb3384699f993862c9a/validation/tidal-0.2.7-linux-x86_64.json"
@@ -61,10 +65,22 @@
           "macos-aarch64": {
             "status": "partial",
             "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/944600c43fe486d1e56bbbb3384699f993862c9a/validation/tidal-0.2.7-macos-aarch64.json"
+          },
+          "macos-x86_64": {
+            "status": "partial",
+            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/cbbe25a7961b2f7ffc49bcd3c735592595a538ef/validation/tidal-0.2.7-macos-x86_64.json"
+          },
+          "windows-x86_64": {
+            "status": "passed",
+            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/cbbe25a7961b2f7ffc49bcd3c735592595a538ef/validation/tidal-0.2.7-windows-x86_64.json"
           }
         }
       },
       "packages": {
+        "linux-aarch64": {
+          "package": "https://github.com/vicrodh/chilpa-pg-tidal/releases/download/v0.2.7/0.2.7-aarch64-unknown-linux-gnu.zip",
+          "sha256": "de3a698bda9972cdb2ac4902d77ea68fc79b5d0e6acdb1977e3c900eb9870b99"
+        },
         "linux-x86_64": {
           "package": "https://github.com/vicrodh/chilpa-pg-tidal/releases/download/v0.2.7/0.2.7-x86_64-unknown-linux-gnu.zip",
           "sha256": "dec4a46b4de04a4c51ea63999e89d508d34d217d5ef8a151a65af8a081dd64e6"
@@ -72,6 +88,14 @@
         "macos-aarch64": {
           "package": "https://github.com/vicrodh/chilpa-pg-tidal/releases/download/v0.2.7/0.2.7-aarch64-apple-darwin.zip",
           "sha256": "5efae39eafe0bbad662112389087fb1bbea8b291468929322930eeb6c065ffe3"
+        },
+        "macos-x86_64": {
+          "package": "https://github.com/vicrodh/chilpa-pg-tidal/releases/download/v0.2.7/0.2.7-x86_64-apple-darwin.zip",
+          "sha256": "21cda3ed6114b7ea2cf86cb62c6724d93298c1bd324329fd46d790aeadfab895"
+        },
+        "windows-x86_64": {
+          "package": "https://github.com/vicrodh/chilpa-pg-tidal/releases/download/v0.2.7/0.2.7-x86_64-pc-windows-msvc.zip",
+          "sha256": "f4b06cf563de18a5b9d9ee842f8afc0b23b1ee4c095d234da572b7e7465280b0"
         }
       }
     },
@@ -79,7 +103,7 @@
       "id": "app.chilpa.spotify",
       "name": "Spotify",
       "version": "0.3.11",
-      "description": "Third-party Spotify search, library, genre discovery, Radio, playlists, lyrics and playback. Requires Chilpa 0.1.3; Premium for audio; personal Client ID recommended. Inspired by Spotifast by Carmine Paolino.",
+      "description": "Third-party Spotify search, library, genre discovery, Radio, playlists, lyrics and playback. Requires Chilpa 0.1.3 (0.1.4 on Windows); Linux, macOS and Windows; Premium for audio; personal Client ID recommended. Inspired by Spotifast by Carmine Paolino.",
       "author": "vicrodh",
       "category": "Streaming",
       "repository": "https://github.com/vicrodh/chilpa-pg-spotify",
@@ -95,6 +119,10 @@
         "status": "partial",
         "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/944600c43fe486d1e56bbbb3384699f993862c9a/validation/spotify-0.3.11-linux-x86_64.json",
         "platforms": {
+          "linux-aarch64": {
+            "status": "partial",
+            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/cbbe25a7961b2f7ffc49bcd3c735592595a538ef/validation/spotify-0.3.11-linux-aarch64.json"
+          },
           "linux-x86_64": {
             "status": "partial",
             "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/944600c43fe486d1e56bbbb3384699f993862c9a/validation/spotify-0.3.11-linux-x86_64.json"
@@ -102,10 +130,22 @@
           "macos-aarch64": {
             "status": "partial",
             "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/944600c43fe486d1e56bbbb3384699f993862c9a/validation/spotify-0.3.11-macos-aarch64.json"
+          },
+          "macos-x86_64": {
+            "status": "partial",
+            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/cbbe25a7961b2f7ffc49bcd3c735592595a538ef/validation/spotify-0.3.11-macos-x86_64.json"
+          },
+          "windows-x86_64": {
+            "status": "passed",
+            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/cbbe25a7961b2f7ffc49bcd3c735592595a538ef/validation/spotify-0.3.11-windows-x86_64.json"
           }
         }
       },
       "packages": {
+        "linux-aarch64": {
+          "package": "https://github.com/vicrodh/chilpa-pg-spotify/releases/download/v0.3.11/app.chilpa.spotify-0.3.11-linux-aarch64.zip",
+          "sha256": "648ada254f21f84545d51b91f977458ffc85f3d06dfeabfdcadd4ca8d7b9f2f2"
+        },
         "linux-x86_64": {
           "package": "https://github.com/vicrodh/chilpa-pg-spotify/releases/download/v0.3.11/app.chilpa.spotify-0.3.11-linux-x86_64.zip",
           "sha256": "0552d5bcf09f69950525186c01af1a8a5d78004129ac3ece1ce7fc22242998e7"
@@ -113,6 +153,14 @@
         "macos-aarch64": {
           "package": "https://github.com/vicrodh/chilpa-pg-spotify/releases/download/v0.3.11/app.chilpa.spotify-0.3.11-macos-aarch64.zip",
           "sha256": "acf2bcf2415dd5ad6c0e92f63ebc7703aa09fbd2e319b0bd8f73a9855449fec3"
+        },
+        "macos-x86_64": {
+          "package": "https://github.com/vicrodh/chilpa-pg-spotify/releases/download/v0.3.11/app.chilpa.spotify-0.3.11-macos-x86_64.zip",
+          "sha256": "25ae715f09ad1646552bb48192f5dfd26292ffa16b7de998877560aefa8431dc"
+        },
+        "windows-x86_64": {
+          "package": "https://github.com/vicrodh/chilpa-pg-spotify/releases/download/v0.3.11/app.chilpa.spotify-0.3.11-windows-x86_64.zip",
+          "sha256": "3d3dcd69221448f2de7aad7883ee306dab088164fde7062778b73ac798903834"
         }
       }
     },
@@ -193,40 +241,64 @@
     {
       "id": "io.github.vicrodh.qbz",
       "name": "QBZ (Qobuz client)",
-      "version": "0.1.6",
-      "description": "(Additional packages required) Qobuz browsing, search, library and playback. Requires Chilpa 0.1.3, Firefox and FFmpeg. A background Firefox instance handles authentication and stream decryption; Chilpa plays the audio. Linux x86_64 (glibc 2.38+) and macOS Apple Silicon (macOS 26+).",
+      "version": "0.1.7",
+      "description": "(Additional packages required) Qobuz browsing, search, library and playback. Requires Chilpa 0.1.3, Firefox and FFmpeg. A background Firefox instance handles authentication and stream decryption; Chilpa plays the audio. Linux x86_64 and arm64 (glibc 2.36+), macOS Apple Silicon and Intel (macOS 14+) and Windows x86_64 (Chilpa 0.1.4+).",
       "author": "vicrodh",
       "category": "Streaming",
       "repository": "https://github.com/vicrodh/chilpa-pg-qbz",
-      "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.6/pg-qbz-0.1.6-linux-x86_64.zip",
-      "sha256": "778150747cfeae7f6f2e78abed22671a1fe1b2cd60c7f6478b48c0aadc6b85fb",
+      "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.7/pg-qbz-0.1.7-linux-x86_64.zip",
+      "sha256": "055b06866492c586aae01ff4639f20975062a38021edf151a603e3994c161126",
       "api": {
         "min": 1,
         "max": 1
       },
       "classification": "third_party",
       "packages": {
+        "linux-aarch64": {
+          "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.7/pg-qbz-0.1.7-linux-aarch64.zip",
+          "sha256": "b711280c68aaea37d3a8814ed0b1ae42907f5181d2d378e217024c2d722bb4df"
+        },
         "linux-x86_64": {
-          "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.6/pg-qbz-0.1.6-linux-x86_64.zip",
-          "sha256": "778150747cfeae7f6f2e78abed22671a1fe1b2cd60c7f6478b48c0aadc6b85fb"
+          "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.7/pg-qbz-0.1.7-linux-x86_64.zip",
+          "sha256": "055b06866492c586aae01ff4639f20975062a38021edf151a603e3994c161126"
         },
         "macos-aarch64": {
-          "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.6/pg-qbz-0.1.6-macos-aarch64.zip",
-          "sha256": "5b81bc52934890f9ef29d4a76b973a226cbc69c6db08ac00f37ddc7f8b2fc073"
+          "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.7/pg-qbz-0.1.7-macos-aarch64.zip",
+          "sha256": "8029c3d07be377421755ccee3d40afd74a7caa575b3fd70b3a5b85b20cf2a7bf"
+        },
+        "macos-x86_64": {
+          "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.7/pg-qbz-0.1.7-macos-x86_64.zip",
+          "sha256": "67f3a707c4ace94d8ace46db329b2d697d2e4374a1b51d4cc000239899114489"
+        },
+        "windows-x86_64": {
+          "package": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.7/pg-qbz-0.1.7-windows-x86_64.zip",
+          "sha256": "93f1726114db03a3cd0a1382c232dd8da4de7bb6b53363966351bcec1ad1b594"
         }
       },
       "validation": {
         "project": "Chilpa",
-        "status": "passed",
-        "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/3f1cf58efab8fe19ed978c33122860cac960e059/validation/qbz-0.1.6-linux-x86_64.json",
+        "status": "partial",
+        "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/15718906b2d81a046fd83a349069fafad34b4bda/validation/qbz-0.1.7-linux-x86_64.json",
         "platforms": {
+          "linux-aarch64": {
+            "status": "partial",
+            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/15718906b2d81a046fd83a349069fafad34b4bda/validation/qbz-0.1.7-linux-aarch64.json"
+          },
           "linux-x86_64": {
             "status": "passed",
-            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/3f1cf58efab8fe19ed978c33122860cac960e059/validation/qbz-0.1.6-linux-x86_64.json"
+            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/15718906b2d81a046fd83a349069fafad34b4bda/validation/qbz-0.1.7-linux-x86_64.json"
           },
           "macos-aarch64": {
             "status": "passed",
-            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/3f1cf58efab8fe19ed978c33122860cac960e059/validation/qbz-0.1.6-macos-aarch64.json"
+            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/15718906b2d81a046fd83a349069fafad34b4bda/validation/qbz-0.1.7-macos-aarch64.json"
+          },
+          "macos-x86_64": {
+            "status": "partial",
+            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/15718906b2d81a046fd83a349069fafad34b4bda/validation/qbz-0.1.7-macos-x86_64.json"
+          },
+          "windows-x86_64": {
+            "status": "passed",
+            "report": "https://raw.githubusercontent.com/vicrodh/chilpa-3rd-party-plugins/15718906b2d81a046fd83a349069fafad34b4bda/validation/qbz-0.1.7-windows-x86_64.json"
           }
         }
       }
