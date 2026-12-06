@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "plugin_id": "app.chilpa.spotify",
+  "plugin_version": "0.3.11",
+  "author": "vicrodh",
+  "classification": "official",
+  "validation": {
+    "project": "Chilpa",
+    "status": "passed",
+    "date": "2026-12-06",
+    "scope": [
+      "CI tests and production packaging on the platform's own runner",
+      "the exact package loaded by the released Chilpa host in a disposable profile",
+      "the maintainer's own smoke on this platform"
+    ],
+    "pending": [],
+    "hosts": [
+      {
+        "version": "0.1.4",
+        "backend": "native",
+        "source_commit": "ca04c2b7a443a41814d2c322fa54e1bc85e4b072"
+      }
+    ]
+  },
+  "source": {
+    "repository": "https://github.com/vicrodh/chilpa-pg-spotify",
+    "commit": "36e90d8df447210b19044fe6634d520c2c84df0c",
+    "tag": "v0.3.11",
+    "tag_commit": "7c2c27ee1e9174143ef96283b1369a5a48f01c43"
+  },
+  "package": {
+    "name": "app.chilpa.spotify-0.3.11-windows-x86_64.zip",
+    "url": "https://github.com/vicrodh/chilpa-pg-spotify/releases/download/v0.3.11/app.chilpa.spotify-0.3.11-windows-x86_64.zip",
+    "sha256": "3d3dcd69221448f2de7aad7883ee306dab088164fde7062778b73ac798903834",
+    "compressed_bytes": 3881995,
+    "expanded_bytes": 12806798,
+    "platform": "windows-x86_64",
+    "publication": "release"
+  },
+  "contract": {
+    "api_version": 1,
+    "runtime": "process"
+  },
+  "permissions": [
+    {
+      "type": "network",
+      "domains": [
+        "accounts.spotify.com",
+        "api.spotify.com",
+        "api-partner.spotify.com",
+        "apresolve.spotify.com",
+        "clienttoken.spotify.com",
+        "spclient.wg.spotify.com",
+        "audio-fa.scdn.co",
+        "i.scdn.co",
+        "mosaic.scdn.co",
+        "image-cdn-ak.spotifycdn.com",
+        "image-cdn-fa.spotifycdn.com"
+      ]
+    },
+    {
+      "type": "register_source"
+    },
+    {
+      "type": "register_panel"
+    },
+    {
+      "type": "own_account",
+      "keyring": false
+    }
+  ],
+  "ci": {
+    "status": "passed",
+    "run": "https://github.com/vicrodh/chilpa-pg-spotify/actions/runs/47610330539",
+    "build_commit": "36e90d8df447210b19044fe6634d520c2c84df0c"
+  },
+  "exact_package_host_integration": "passed",
+  "live_account_playback": "maintainer smoke passed, not itemized",
+  "physical_audio": "maintainer smoke passed, not itemized",
+  "maintainer_smoke": {
+    "date": "2026-12-06",
+    "verdict": "passed",
+    "itemized": false,
+    "machine": "maintainer's Windows PC",
+    "host": "not stated",
+    "package": "app.chilpa.spotify-0.3.11-windows-x86_64.zip",
+    "package_sha256": "3d3dcd69221448f2de7aad7883ee306dab088164fde7062778b73ac798903834",
+    "built_from": "36e90d8",
+    "ci_run": 47610330539,
+    "maintainer_words": "Verde, publica"
+  },
+  "host_checks": [
+    {
+      "plugin": "app.chilpa.spotify",
+      "version": "0.3.11",
+      "platform": "windows-x86_64",
+      "status": "passed",
+      "package": {
+        "file": "app.chilpa.spotify-0.3.11-windows-x86_64.zip",
+        "sha256": "3d3dcd69221448f2de7aad7883ee306dab088164fde7062778b73ac798903834"
+      },
+      "host": {
+        "version": "0.1.4",
+        "source_commit": "ca04c2b7a443a41814d2c322fa54e1bc85e4b072",
+        "platform": "windows-x86_64",
+        "binary_sha256": null,
+        "system": "Windows 2022Server AMD64",
+        "display": "windows",
+        "profile": "disposable",
+        "exact_package_installed": true,
+        "approval": "pre-approved for what the manifest asks"
+      },
+      "checks": [
+        "host starts with the package installed",
+        "host starts the package's worker",
+        "worker stays running for 10 s",
+        "installed worker unchanged",
+        "no interface failure in the host log"
+      ],
+      "results": {
+        "worker_started": true,
+        "worker_held": true,
+        "worker_unchanged": true,
+        "log_failures": []
+      },
+      "physical_audio_used": false,
+      "live_account_used": false,
+      "real_profile_modified": false
+    }
+  ]
+}
