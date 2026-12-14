@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "plugin_id": "app.chilpa.spotify",
+  "plugin_version": "0.3.12",
+  "author": "vicrodh",
+  "classification": "official",
+  "validation": {
+    "project": "Chilpa",
+    "status": "passed",
+    "date": "2026-12-13",
+    "scope": [
+      "CI tests and production packaging on the platform's own runner",
+      "the exact package loaded by the released Chilpa host in a disposable profile",
+      "the maintainer's own smoke on this platform"
+    ],
+    "pending": [],
+    "hosts": [
+      {
+        "version": "0.1.4",
+        "backend": "native",
+        "source_commit": "ca04c2b7a443a41814d2c322fa54e1bc85e4b072"
+      }
+    ]
+  },
+  "source": {
+    "repository": "https://github.com/vicrodh/chilpa-pg-spotify",
+    "commit": "17e296159c91d8f26382c4fcc7b6c97759859b4d",
+    "tag": "v0.3.12"
+  },
+  "package": {
+    "name": "app.chilpa.spotify-0.3.12-linux-x86_64.zip",
+    "url": "https://github.com/vicrodh/chilpa-pg-spotify/releases/download/v0.3.12/app.chilpa.spotify-0.3.12-linux-x86_64.zip",
+    "sha256": "f217d6e5e6f18cad5399dc2ae8d833c3e7e7b3308abcf21b56b530e3942786d3",
+    "compressed_bytes": 4127459,
+    "expanded_bytes": 12400629,
+    "platform": "linux-x86_64",
+    "publication": "release"
+  },
+  "contract": {
+    "api_version": 1,
+    "runtime": "process"
+  },
+  "permissions": [
+    {
+      "type": "network",
+      "domains": [
+        "accounts.spotify.com",
+        "api.spotify.com",
+        "api-partner.spotify.com",
+        "apresolve.spotify.com",
+        "clienttoken.spotify.com",
+        "spclient.wg.spotify.com",
+        "audio-fa.scdn.co",
+        "i.scdn.co",
+        "mosaic.scdn.co",
+        "image-cdn-ak.spotifycdn.com",
+        "image-cdn-fa.spotifycdn.com"
+      ]
+    },
+    {
+      "type": "register_source"
+    },
+    {
+      "type": "register_panel"
+    },
+    {
+      "type": "own_account",
+      "keyring": false
+    }
+  ],
+  "ci": {
+    "status": "passed",
+    "run": "https://github.com/vicrodh/chilpa-pg-spotify/actions/runs/49186267872",
+    "build_commit": "17e296159c91d8f26382c4fcc7b6c97759859b4d"
+  },
+  "exact_package_host_integration": "passed",
+  "live_account_playback": "maintainer smoke passed, not itemized",
+  "physical_audio": "maintainer smoke passed, not itemized",
+  "maintainer_smoke": {
+    "date": "2026-12-13",
+    "verdict": "passed",
+    "itemized": false,
+    "machine": "maintainer's Linux desktop",
+    "host": "not stated",
+    "package": "app.chilpa.spotify-0.3.12-linux-x86_64.zip",
+    "package_sha256": "9f71230f5bc3d6194e870d10154d760933d1dfb6bee54a2f0503579e1ee3c84f",
+    "built_from": "9241ab1",
+    "note": "Installed in the maintainer's profile since 2026-12-01 and used with a live account; the installed files match this ZIP. The tag adds test, CI and README changes only. The listed package is the CI build of the tag.",
+    "maintainer_words": "Tambien prob\u00e9 Spotify con mi cuenta, creo (es el que esta instalado, no?)"
+  },
+  "host_checks": [
+    {
+      "plugin": "app.chilpa.spotify",
+      "version": "0.3.12",
+      "platform": "linux-x86_64",
+      "status": "passed",
+      "package": {
+        "file": "app.chilpa.spotify-0.3.12-linux-x86_64.zip",
+        "sha256": "f217d6e5e6f18cad5399dc2ae8d833c3e7e7b3308abcf21b56b530e3942786d3"
+      },
+      "host": {
+        "version": "0.1.4",
+        "source_commit": "ca04c2b7a443a41814d2c322fa54e1bc85e4b072",
+        "platform": "linux-x86_64",
+        "binary_sha256": "8523d83edf49ca5d76aaae4fd931fa0add7cde4791acd275356577cdbd271d44",
+        "system": "Linux 7.0.0-1018-aws x86_64",
+        "display": "offscreen",
+        "profile": "disposable",
+        "exact_package_installed": true,
+        "approval": "pre-approved for what the manifest asks"
+      },
+      "checks": [
+        "host starts with the package installed",
+        "host starts the package's worker",
+        "worker stays running for 10 s",
+        "installed worker unchanged",
+        "no interface failure in the host log"
+      ],
+      "results": {
+        "worker_started": true,
+        "worker_held": true,
+        "worker_unchanged": true,
+        "log_failures": []
+      },
+      "physical_audio_used": false,
+      "live_account_used": false,
+      "real_profile_modified": false
+    }
+  ]
+}
