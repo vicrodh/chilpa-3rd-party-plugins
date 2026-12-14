@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "plugin_id": "app.chilpa.spotify",
+  "plugin_version": "0.3.12",
+  "author": "vicrodh",
+  "classification": "official",
+  "validation": {
+    "project": "Chilpa",
+    "status": "partial",
+    "date": "2026-12-13",
+    "scope": [
+      "CI tests and production packaging on the platform's own runner",
+      "the exact package loaded by the released Chilpa host in a disposable profile"
+    ],
+    "pending": [
+      "the maintainer's own smoke on this platform"
+    ],
+    "hosts": [
+      {
+        "version": "0.1.4",
+        "backend": "native",
+        "source_commit": "ca04c2b7a443a41814d2c322fa54e1bc85e4b072"
+      }
+    ]
+  },
+  "source": {
+    "repository": "https://github.com/vicrodh/chilpa-pg-spotify",
+    "commit": "17e296159c91d8f26382c4fcc7b6c97759859b4d",
+    "tag": "v0.3.12"
+  },
+  "package": {
+    "name": "app.chilpa.spotify-0.3.12-macos-aarch64.zip",
+    "url": "https://github.com/vicrodh/chilpa-pg-spotify/releases/download/v0.3.12/app.chilpa.spotify-0.3.12-macos-aarch64.zip",
+    "sha256": "4a6701a59cb459c4c5e933f1c4e971c57d8956c2ac33933b392762166cbd472d",
+    "compressed_bytes": 3745606,
+    "expanded_bytes": 11188909,
+    "platform": "macos-aarch64",
+    "publication": "release"
+  },
+  "contract": {
+    "api_version": 1,
+    "runtime": "process"
+  },
+  "permissions": [
+    {
+      "type": "network",
+      "domains": [
+        "accounts.spotify.com",
+        "api.spotify.com",
+        "api-partner.spotify.com",
+        "apresolve.spotify.com",
+        "clienttoken.spotify.com",
+        "spclient.wg.spotify.com",
+        "audio-fa.scdn.co",
+        "i.scdn.co",
+        "mosaic.scdn.co",
+        "image-cdn-ak.spotifycdn.com",
+        "image-cdn-fa.spotifycdn.com"
+      ]
+    },
+    {
+      "type": "register_source"
+    },
+    {
+      "type": "register_panel"
+    },
+    {
+      "type": "own_account",
+      "keyring": false
+    }
+  ],
+  "ci": {
+    "status": "passed",
+    "run": "https://github.com/vicrodh/chilpa-pg-spotify/actions/runs/49186267872",
+    "build_commit": "17e296159c91d8f26382c4fcc7b6c97759859b4d"
+  },
+  "exact_package_host_integration": "passed",
+  "live_account_playback": "not tested",
+  "physical_audio": "not tested",
+  "maintainer_smoke": null,
+  "host_checks": [
+    {
+      "plugin": "app.chilpa.spotify",
+      "version": "0.3.12",
+      "platform": "macos-aarch64",
+      "status": "passed",
+      "package": {
+        "file": "app.chilpa.spotify-0.3.12-macos-aarch64.zip",
+        "sha256": "4a6701a59cb459c4c5e933f1c4e971c57d8956c2ac33933b392762166cbd472d"
+      },
+      "host": {
+        "version": "0.1.4",
+        "source_commit": "ca04c2b7a443a41814d2c322fa54e1bc85e4b072",
+        "platform": "macos-aarch64",
+        "binary_sha256": null,
+        "system": "Darwin 24.6.0 arm64",
+        "display": "offscreen",
+        "profile": "disposable",
+        "exact_package_installed": true,
+        "approval": "pre-approved for what the manifest asks"
+      },
+      "checks": [
+        "host starts with the package installed",
+        "host starts the package's worker",
+        "worker stays running for 10 s",
+        "installed worker unchanged",
+        "no interface failure in the host log"
+      ],
+      "results": {
+        "worker_started": true,
+        "worker_held": true,
+        "worker_unchanged": true,
+        "log_failures": []
+      },
+      "physical_audio_used": false,
+      "live_account_used": false,
+      "real_profile_modified": false
+    }
+  ]
+}

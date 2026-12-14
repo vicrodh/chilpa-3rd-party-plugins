@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "plugin_id": "io.github.vicrodh.qbz",
+  "plugin_version": "0.1.8",
+  "author": "vicrodh",
+  "classification": "official",
+  "validation": {
+    "project": "Chilpa",
+    "status": "partial",
+    "date": "2026-12-13",
+    "scope": [
+      "CI tests and production packaging on the platform's own runner",
+      "the exact package loaded by the released Chilpa host in a disposable profile"
+    ],
+    "pending": [
+      "the maintainer's own smoke on this platform"
+    ],
+    "hosts": [
+      {
+        "version": "0.1.4",
+        "backend": "native",
+        "source_commit": "ca04c2b7a443a41814d2c322fa54e1bc85e4b072"
+      }
+    ]
+  },
+  "source": {
+    "repository": "https://github.com/vicrodh/chilpa-pg-qbz",
+    "commit": "ac4dad3e5118e92f2ee9791b5d294bdaacd95515",
+    "tag": "v0.1.8"
+  },
+  "package": {
+    "name": "pg-qbz-0.1.8-windows-x86_64.zip",
+    "url": "https://github.com/vicrodh/chilpa-pg-qbz/releases/download/v0.1.8/pg-qbz-0.1.8-windows-x86_64.zip",
+    "sha256": "f93f25ab17d0cabc7fabf2f26f2e504a0e4c8cda3c1ffff6279c25527dec30e3",
+    "compressed_bytes": 18936089,
+    "expanded_bytes": 42267901,
+    "platform": "windows-x86_64",
+    "publication": "release"
+  },
+  "contract": {
+    "api_version": 1,
+    "runtime": "process"
+  },
+  "permissions": [
+    {
+      "type": "network",
+      "domains": [
+        "www.qobuz.com",
+        "qobuz-qobuz-prod.web.arc-cdn.net",
+        "play.qobuz.com",
+        "streaming-qobuz-std.akamaized.net",
+        "static.qobuz.com",
+        "d12eggcejhfkay.cloudfront.net",
+        "127.0.0.1"
+      ]
+    },
+    {
+      "type": "register_source"
+    },
+    {
+      "type": "register_panel"
+    },
+    {
+      "type": "own_account",
+      "keyring": false
+    },
+    {
+      "type": "desktop_companion",
+      "entry": "browser/qbz-browser"
+    }
+  ],
+  "ci": {
+    "status": "passed",
+    "run": "https://github.com/vicrodh/chilpa-pg-qbz/actions/runs/49186262570",
+    "build_commit": "ac4dad3e5118e92f2ee9791b5d294bdaacd95515"
+  },
+  "exact_package_host_integration": "passed",
+  "live_account_playback": "not tested",
+  "physical_audio": "not tested",
+  "maintainer_smoke": null,
+  "host_checks": [
+    {
+      "plugin": "io.github.vicrodh.qbz",
+      "version": "0.1.8",
+      "platform": "windows-x86_64",
+      "status": "passed",
+      "package": {
+        "file": "0.1.8-windows-x86_64.zip",
+        "sha256": "f93f25ab17d0cabc7fabf2f26f2e504a0e4c8cda3c1ffff6279c25527dec30e3"
+      },
+      "host": {
+        "version": "0.1.4",
+        "source_commit": "ca04c2b7a443a41814d2c322fa54e1bc85e4b072",
+        "platform": "windows-x86_64",
+        "binary_sha256": null,
+        "system": "Windows 2022Server AMD64",
+        "display": "windows",
+        "profile": "disposable",
+        "exact_package_installed": true,
+        "approval": "pre-approved for what the manifest asks"
+      },
+      "checks": [
+        "host starts with the package installed",
+        "host starts the package's worker",
+        "worker stays running for 10 s",
+        "installed worker unchanged",
+        "no interface failure in the host log"
+      ],
+      "results": {
+        "worker_started": true,
+        "worker_held": true,
+        "worker_unchanged": true,
+        "log_failures": []
+      },
+      "physical_audio_used": false,
+      "live_account_used": false,
+      "real_profile_modified": false
+    }
+  ]
+}
