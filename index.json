@@ -4,13 +4,13 @@
     {
       "id": "io.github.shinnycharizard.apple-music",
       "name": "Apple Music (Lossless)",
-      "version": "1.1.3",
-      "description": "Apple Music web catalogue, favourites and lyrics with separate native lossless playback. Subscription required. Linux x86_64.",
+      "version": "2.0.0",
+      "description": "Apple Music catalogue, library, lyrics, Classical metadata and lossless ALAC/Dolby Atmos playback with single sign-in. Subscription required. Linux x86_64 and experimental Windows x86_64 (WSL required).",
       "author": "ShinnyCharizard",
       "category": "Streaming",
       "repository": "https://github.com/ShinnyCharizard/apple-music-source",
-      "package": "https://github.com/ShinnyCharizard/apple-music-source/releases/download/v1.1.3/apple-music-source-1.1.3-linux-x86_64.zip",
-      "sha256": "9dbaf0464fbc5db48e3cc888a6e228df35525fee085a7c8ecf73a76052d5e932",
+      "package": "https://github.com/ShinnyCharizard/apple-music-source/releases/download/v2.0.0/apple-music-source-2.0.0-linux-x86_64.zip",
+      "sha256": "dbbd14babec9dad476781a950fa3c37dd210e8aea3b640517791950ba13bb169",
       "api": {
         "min": 1,
         "max": 1
@@ -18,18 +18,26 @@
       "classification": "third_party",
       "packages": {
         "linux-x86_64": {
-          "sha256": "9dbaf0464fbc5db48e3cc888a6e228df35525fee085a7c8ecf73a76052d5e932",
-          "package": "https://github.com/ShinnyCharizard/apple-music-source/releases/download/v1.1.3/apple-music-source-1.1.3-linux-x86_64.zip"
+          "sha256": "dbbd14babec9dad476781a950fa3c37dd210e8aea3b640517791950ba13bb169",
+          "package": "https://github.com/ShinnyCharizard/apple-music-source/releases/download/v2.0.0/apple-music-source-2.0.0-linux-x86_64.zip"
+        },
+        "windows-x86_64": {
+          "sha256": "c3b13202cd94ab47d0d1738601b486fff403b1be916e1620085cad6706300b08",
+          "package": "https://github.com/ShinnyCharizard/apple-music-source/releases/download/v2.0.0/apple-music-source-2.0.0-windows-x86_64.zip"
         }
       },
       "validation": {
         "project": "Chilpa",
         "status": "passed",
-        "report": "https://raw.githubusercontent.com/ShinnyCharizard/chilpa-3rd-party-plugins/7d834adf1e50689e5014aef9bc21522fc78aeeca/validation/apple-music-source-1.1.3-linux-x86_64.json",
+        "report": "https://raw.githubusercontent.com/ShinnyCharizard/chilpa-3rd-party-plugins/ae6bcd18cc71b1ab7d035a413b867e52f2d56bc5/validation/apple-music-source-2.0.0-linux-x86_64.json",
         "platforms": {
           "linux-x86_64": {
             "status": "passed",
-            "report": "https://raw.githubusercontent.com/ShinnyCharizard/chilpa-3rd-party-plugins/7d834adf1e50689e5014aef9bc21522fc78aeeca/validation/apple-music-source-1.1.3-linux-x86_64.json"
+            "report": "https://raw.githubusercontent.com/ShinnyCharizard/chilpa-3rd-party-plugins/ae6bcd18cc71b1ab7d035a413b867e52f2d56bc5/validation/apple-music-source-2.0.0-linux-x86_64.json"
+          },
+          "windows-x86_64": {
+            "status": "passed",
+            "report": "https://raw.githubusercontent.com/ShinnyCharizard/chilpa-3rd-party-plugins/ae6bcd18cc71b1ab7d035a413b867e52f2d56bc5/validation/apple-music-source-2.0.0-windows-x86_64.json"
           }
         }
       }
