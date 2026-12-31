@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "plugin_id": "io.github.shinnycharizard.apple-music",
+  "plugin_version": "2.0.0",
+  "author": "ShinnyCharizard",
+  "classification": "third_party",
+  "validation": {
+    "project": "Chilpa",
+    "status": "passed",
+    "date": "2026-12-31",
+    "hosts": [
+      {
+        "version": "0.1.6",
+        "backend": "native"
+      }
+    ],
+    "scope": [
+      "CI workspace tests (107 passed), release packaging, package check and offline native smoke",
+      "published GitHub Release asset SHA-256 verified against SHA256SUMS",
+      "live Linux x86_64 sign-in, library browsing, Classical metadata and ALAC/Atmos playback"
+    ]
+  },
+  "source": {
+    "repository": "https://github.com/ShinnyCharizard/apple-music-source",
+    "commit": "aaaf19f33ddb80bb2e8f73a35a7f58a3c2582707",
+    "tag": "v2.0.0"
+  },
+  "ci": {
+    "status": "passed",
+    "run": "https://github.com/ShinnyCharizard/apple-music-source/actions/runs/52995824886",
+    "build_commit": "aaaf19f33ddb80bb2e8f73a35a7f58a3c2582707"
+  },
+  "package": {
+    "name": "apple-music-source-2.0.0-linux-x86_64.zip",
+    "url": "https://github.com/ShinnyCharizard/apple-music-source/releases/download/v2.0.0/apple-music-source-2.0.0-linux-x86_64.zip",
+    "sha256": "dbbd14babec9dad476781a950fa3c37dd210e8aea3b640517791950ba13bb169",
+    "platform": "linux-x86_64",
+    "compressed_bytes": 6276191,
+    "expanded_bytes": 15229880,
+    "files": 13,
+    "binary_sha256": "453cc2720f7286a397d2e95e0c4bbe2c7d107fd4bc9e5408ba9eb4dbfcdbb73c",
+    "download_verified": true
+  },
+  "contract": {
+    "api_version": 1,
+    "process_protocol": 1,
+    "runtime": "process"
+  },
+  "permissions": [
+    {
+      "type": "network",
+      "domains": [
+        "music.apple.com",
+        "classical.music.apple.com",
+        "amp-api.music.apple.com",
+        "play.itunes.apple.com",
+        "sf-api-token-service.itunes.apple.com",
+        "itunes.apple.com",
+        "mzstatic.com",
+        "universal-activity-service.itunes.apple.com",
+        "raw.githubusercontent.com",
+        "127.0.0.1"
+      ]
+    },
+    {
+      "type": "register_source"
+    },
+    {
+      "type": "register_panel"
+    },
+    {
+      "type": "own_account",
+      "keyring": false
+    }
+  ]
+}
