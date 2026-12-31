@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "plugin_id": "io.github.shinnycharizard.apple-music",
+  "plugin_version": "2.0.0",
+  "author": "ShinnyCharizard",
+  "classification": "third_party",
+  "validation": {
+    "project": "Chilpa",
+    "status": "passed",
+    "date": "2026-12-31",
+    "hosts": [
+      {
+        "version": "0.1.6",
+        "backend": "native"
+      }
+    ],
+    "scope": [
+      "CI release packaging on windows-2022 and package verification on ubuntu-24.04",
+      "published GitHub Release asset SHA-256 verified against SHA256SUMS",
+      "live Windows 11 x86_64 WSL detection via desktop companion, FairPlay library download/provisioning, sign-in and playback (experimental)"
+    ]
+  },
+  "source": {
+    "repository": "https://github.com/ShinnyCharizard/apple-music-source",
+    "commit": "aaaf19f33ddb80bb2e8f73a35a7f58a3c2582707",
+    "tag": "v2.0.0"
+  },
+  "ci": {
+    "status": "passed",
+    "run": "https://github.com/ShinnyCharizard/apple-music-source/actions/runs/52995824886",
+    "build_commit": "aaaf19f33ddb80bb2e8f73a35a7f58a3c2582707"
+  },
+  "package": {
+    "name": "apple-music-source-2.0.0-windows-x86_64.zip",
+    "url": "https://github.com/ShinnyCharizard/apple-music-source/releases/download/v2.0.0/apple-music-source-2.0.0-windows-x86_64.zip",
+    "sha256": "c3b13202cd94ab47d0d1738601b486fff403b1be916e1620085cad6706300b08",
+    "platform": "windows-x86_64",
+    "compressed_bytes": 11206584,
+    "expanded_bytes": 26377259,
+    "files": 14,
+    "binary_sha256": "1c12a665c7cf8461db3424b674653d6f01f7a981b3a9a8659b2e03e9092db0ad",
+    "download_verified": true
+  },
+  "contract": {
+    "api_version": 1,
+    "process_protocol": 1,
+    "runtime": "process"
+  },
+  "permissions": [
+    {
+      "type": "network",
+      "domains": [
+        "music.apple.com",
+        "classical.music.apple.com",
+        "amp-api.music.apple.com",
+        "play.itunes.apple.com",
+        "sf-api-token-service.itunes.apple.com",
+        "itunes.apple.com",
+        "mzstatic.com",
+        "universal-activity-service.itunes.apple.com",
+        "raw.githubusercontent.com",
+        "127.0.0.1"
+      ]
+    },
+    {
+      "type": "register_source"
+    },
+    {
+      "type": "register_panel"
+    },
+    {
+      "type": "own_account",
+      "keyring": false
+    },
+    {
+      "type": "desktop_companion",
+      "entry": "plugin"
+    }
+  ]
+}
